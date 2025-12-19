@@ -1,0 +1,10 @@
+[package]
+name = "test_rusqlite"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rusqlite = { version = "0.37.0", features = ["bundled"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_cbor = "0.11.2"  # unified error handling
+zstd = "0.13.3"
